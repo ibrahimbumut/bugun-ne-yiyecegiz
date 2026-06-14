@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cat \"/Users/ibrahimbarisumut/Desktop/Bugün Ne Yiyeceğiz ?/Bugün Ne Yiyeceğiz ?/ContentView.swift\")",
+      "Bash(cat \"/Users/ibrahimbarisumut/Desktop/Bugün Ne Yiyeceğiz ?/Bugün Ne Yiyeceğiz ?/Bugu_n_Ne_Yiyeceg_iz__App.swift\")",
+      "Bash(brew --version)",
+      "Bash(ls /usr/local/bin/ 2>/dev/null || echo \"no /usr/local/bin\")",
+      "Bash(gh auth *)"
+    ]
+  }
+}

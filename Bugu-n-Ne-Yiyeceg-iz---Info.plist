@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>App Transport Security Settings
+App Transport Security Settings
+App Transport Security Settings
+</key>
+	<dict>
+		<key>Allow Arbitrary Loads</key>
+		<true/>
+	</dict>
+	<key>Privacy - Location When In Use Usage Description
+Privacy - Location When In Use Usage Description
+</key>
+	<string>Yakınındaki restoranları bulmak için konumuna ihtiyacımız var
+</string>
+</dict>
+</plist>
